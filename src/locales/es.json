@@ -1,0 +1,11 @@
+{
+  "nav": { "home": "Inicio", "projects": "Proyectos", "contact": "Contacto" },
+  "home": {
+    "title": "Muaz Zahran",
+    "subtitle": "Ingeniero de Software junior buscando prácticas o primer empleo.",
+    "ctaProjects": "Ver proyectos",
+    "ctaContact": "Contactar"
+  },
+  "projects": { "title": "Proyectos", "caseStudy": "Caso de estudio", "repo": "Repositorio" },
+  "contact": { "title": "Contacto", "email": "Email", "github": "GitHub" }
+}
